@@ -15,14 +15,6 @@ python -m pip install -e .
 python -m pip install pandas networkx ortools==9.15.6755 tensorboard
 ```
 
-On a fresh clone, prepare the fixed-size datasets used for validation and test reporting during curriculum training:
-
-```powershell
-python generate_pc_datasets.py --num-parts 20 30 40 --material-types 2 --val-seed 4321 --test-seed 1234
-```
-
-This writes the fixed 20-, 30-, and 40-part datasets used by the three training stages to `data/pc/`. The paper benchmark uses the four range-based test sets described below.
-
 ## Train the policies
 
 From the repository root, run:
