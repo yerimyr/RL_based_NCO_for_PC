@@ -1,0 +1,23 @@
+_target_: rl4co.envs.PartConsolidationImprovementEnv
+name: pc_improvement
+
+generator_params:
+  num_parts: 20
+  max_num_parts: null
+  material_types: null
+  topology_mode: mixed
+  p_maint_H_low: 0.10
+  p_maint_H_high: 0.50
+  p_standard_low: 0.10
+  p_standard_high: 0.50
+  p_relative_motion_low: 0.10
+  p_relative_motion_high: 0.50
+
+improvement_steps: 20
+random_group_new_group_prob: 0.60
+
+data_dir: ${paths.root_dir}/data/pc
+val_file: pc${env.generator_params.num_parts}_newdist_val_seed4321.npz
+test_file: pc${env.generator_params.num_parts}_newdist_test_seed1234.npz
+
+check_solution: false
